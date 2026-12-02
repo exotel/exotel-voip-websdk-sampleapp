@@ -29,3 +29,10 @@
 ## Support
 
 Write to hello@exotel.in for any support required with integration.
+
+### Web performance metrics
+
+The demo-npm demo uses web-vitals 6, including INP in place of FID.
+After installing dependencies from the company Nexus registry, run
+`cd demo-npm && CI=true npm test -- --watchAll=false --runInBand reportWebVitals.test.js`
+to verify metric callback registration, and `npm run build` to build the demo.
